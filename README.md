@@ -11,3 +11,7 @@ i hope you will try some of my games out and i hope you have fun! 😄</p>
 🎼 composing (fl studio)<br>
 👾 game dev (unity)<br>
 </p>
+
+<hr>
+
+[![itch.io](https://img.shields.io/badge/itch.io-Visit%20my%20profile-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yukiiris.itch.io/)
